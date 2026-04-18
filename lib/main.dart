@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'home_screen.dart';
+import 'package:movie_app/screens/home_screen.dart';
 
 void main() {
   runApp(MyApp());
